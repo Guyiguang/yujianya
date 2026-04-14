@@ -1,0 +1,15 @@
+{
+  "name": "yuer",
+  "version": "0.0.0",
+  "private": true,
+  "workspaces": ["apps/*"],
+  "dependencies": {
+    "@nestjs/jwt": "^11.0.0",
+    "@nestjs/platform-express": "^11.0.1"
+  },
+  "scripts": {
+    "dev": "npm run start:dev -w @yuer/api",
+    "build": "npm run build -w @yuer/api",
+    "test:e2e": "npm run test:e2e -w @yuer/api"
+  }
+}
